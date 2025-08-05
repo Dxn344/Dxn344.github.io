@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects - My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-monochrome all-items-page">
+
+    <nav> <div class="container nav-container">
+            <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+            </button>
+            <ul class="main-menu">
+                <li><a href="index.html#work">Work</a></li>
+                <li><a href="index.html#certificates">Certificates</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#learnings">Learnings</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="all-items-page-header">
+        <h1>All My Projects</h1>
+        <p class="subtitle">A complete collection of my work and case studies.</p>
+        <a href="index.html" class="main-action-btn back-to-main-portfolio-top"><i class="icon">🏠</i> Back to Main Portfolio</a>
+    </header>
+
+    <main>
+        <section class="container section-padding" style="padding-top: 30px; background-color: transparent; box-shadow: none;">
+            <div class="projects-grid all-projects-display">
+                <div class="project-card interactive-frame">
+                    <img src="images/project1_thumbnail.jpg" alt="ภาพผลงาน Project Alpha">
+                    <h3>Project Alpha</h3>
+                    <p>A groundbreaking project focusing on AI-driven solutions for modern problems...</p>
+                    <a href="project1-detail.html" class="view-project-btn main-action-btn">View Details</a>
+                </div>
+                <div class="project-card interactive-frame">
+                    <img src="images/project2_thumbnail.jpg" alt="ภาพผลงาน Project Beta">
+                    <h3>Project Beta</h3>
+                    <p>An innovative e-commerce platform with a focus on user experience...</p>
+                    <a href="project2-detail.html" class="view-project-btn main-action-btn">View Details</a>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer><div class="container"><p>&copy; <span id="currentYearAllProjects"></span> [ชื่อของคุณ].</p></div></footer>
+
+    <script>
+        document.getElementById('currentYearAllProjects').textContent = new Date().getFullYear();
+        // Hamburger Menu JS (เหมือนกับใน index.html)
+        const hamburgerMenuAll = document.querySelector('nav .hamburger-menu');
+        const mainMenuAll = document.querySelector('nav .main-menu');
+        if (hamburgerMenuAll && mainMenuAll) {
+            hamburgerMenuAll.addEventListener('click', () => {
+                hamburgerMenuAll.classList.toggle('active');
+                mainMenuAll.classList.toggle('active');
+                document.body.classList.toggle('no-scroll', mainMenuAll.classList.contains('active'));
+            });
+        }
+    </script>
+</body>
+</html>

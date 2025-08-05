@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Polished Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header-minimal">
+        <div class="container">
+            <p>[Your professional tagline or a brief greeting]</p>
+        </div>
+    </header>
+
+    <nav class="site-nav">
+        <div class="container nav-container">
+            <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            <ul class="main-menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#certificates">Certificate</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#learnings">Learnings</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="work" class="container section-padding section-with-slider">
+            <div class="section-header-flex">
+                <h2 class="section-title"><i class="icon">💼</i> My Projects</h2>
+                <a href="all-projects.html" class="view-all-btn" aria-label="View all projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M3 3h8v8H3V3zm0 10h8v8H3v-8zm10-10h8v8h-8V3zm0 10h8v8h-8v-8z"></path></svg>
+                    <span>View All</span>
+                </a>
+            </div>
+            <div class="content-slider-container">
+                <div class="content-slider-wrapper">
+                    <div class="project-card slider-item">
+                        <img src="images/project1_thumbnail.jpg" alt="Project Alpha Thumbnail">
+                        <h3>Project Alpha</h3>
+                        <p>A brief description of Project Alpha highlighting key features and technologies used.</p>
+                        <a href="project1-detail.html" class="view-project-btn main-action-btn">View Details</a>
+                    </div>
+                    <div class="project-card slider-item">
+                        <img src="images/project2_thumbnail.jpg" alt="Project Beta Thumbnail">
+                        <h3>Project Beta</h3>
+                        <p>An overview of Project Beta, its main objectives, and your role in its development.</p>
+                        <a href="project2-detail.html" class="view-project-btn main-action-btn">View Details</a>
+                    </div>
+                    <div class="project-card slider-item">
+                        <img src="images/project3_thumbnail.jpg" alt="Project Gamma Thumbnail">
+                        <h3>Project Gamma</h3>
+                        <p>Details about Project Gamma, the challenges faced, and solutions implemented.</p>
+                        <a href="project3-detail.html" class="view-project-btn main-action-btn">View Details</a>
+                    </div>
+                    </div>
+                <button class="slider-nav-button prev" aria-label="Previous project">&#10094;</button>
+                <button class="slider-nav-button next" aria-label="Next project">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="certificates" class="container section-padding section-with-slider">
+            <div class="section-header-flex">
+                <h2 class="section-title"><i class="icon">🏆</i> Certificates</h2>
+                <a href="all-certificates.html" class="view-all-btn" aria-label="View all certificates">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M3 3h8v8H3V3zm0 10h8v8H3v-8zm10-10h8v8h-8V3zm0 10h8v8h-8v-8z"></path></svg>
+                    <span>View All</span>
+                </a>
+            </div>
+            <div class="content-slider-container">
+                <div class="content-slider-wrapper">
+                    <div class="certificate-item slider-item">
+                        <a href="javascript:void(0);" onclick="openModal('images/certificate1.jpg', 'Certificate Name 1')" aria-label="View Certificate Name 1">
+                            <img src="images/certificate1.jpg" alt="Certificate Name 1">
+                            <p>Certificate Name 1</p>
+                        </a>
+                    </div>
+                    <div class="certificate-item slider-item">
+                         <a href="javascript:void(0);" onclick="openModal('images/certificate2.png', 'Certificate Name 2')" aria-label="View Certificate Name 2">
+                            <img src="images/certificate2.png" alt="Certificate Name 2">
+                            <p>Certificate Name 2</p>
+                        </a>
+                    </div>
+                    <div class="certificate-item slider-item">
+                        <a href="javascript:void(0);" onclick="openModal('images/certificate3.jpg', 'Certificate Name 3')" aria-label="View Certificate Name 3">
+                            <img src="images/certificate3.jpg" alt="Certificate Name 3">
+                            <p>Certificate Name 3</p>
+                        </a>
+                    </div>
+                    </div>
+                <button class="slider-nav-button prev" aria-label="Previous certificate">&#10094;</button>
+                <button class="slider-nav-button next" aria-label="Next certificate">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="about" class="container section-padding">
+            <h2 class="section-title"><i class="icon">👤</i> About Me</h2>
+            
+            <div class="typing-animation-container">
+                <h3 class="typing-text-output"></h3><span class="typed-cursor"></span>
+            </div>
+
+            <div class="about-me-layout">
+                <div class="about-text-column">
+                    <p>Hello! I'm [Your Name], a passionate [Your Profession/Interest] based in [Your Location]. I thrive on creating [describe what you love to create or do].</p>
+                    <p>With a background in [Your Key Experience/Skill], I specialize in [Your Specialization]. I'm always eager to learn new technologies and methodologies to enhance my work.</p>
+                </div>
+                <div class="about-image-column">
+                    <img src="images/about-me-picture.jpg" alt="Photo of [Your Name]" id="aboutMeImg" onclick="openModal(this.src, this.alt)">
+                </div>
+            </div>
+        </section>
+
+        <section id="learnings" class="container section-padding">
+            <h2 class="section-title"><i class="icon">📖</i> Learnings</h2>
+            <div class="learnings-grid">
+                <div class="learning-item">
+                    <img src="images/learning1_cover.jpg" alt="Cover for [Learning Topic 1]">
+                    <h3>[Learning Topic 1]</h3>
+                    <p>Key takeaways and insights from my study of [Learning Topic 1], and how it applies to my work.</p>
+                    <a href="[Link to relevant resource, if any]" target="_blank" class="main-action-btn">Learn More</a>
+                </div>
+                <div class="learning-item">
+                    <img src="images/learning2_cover.jpg" alt="Cover for [Learning Topic 2]">
+                    <h3>[Learning Topic 2]</h3>
+                    <p>Exploring [Learning Topic 2] has broadened my perspective on [related field or concept].</p>
+                    <a href="[Link to relevant resource, if any]" target="_blank" class="main-action-btn">Learn More</a>
+                </div>
+                </div>
+        </section>
+
+        <section id="contact" class="container section-padding">
+            <h2 class="section-title"><i class="icon">📧</i> Contact</h2>
+            <p>Interested in collaborating or have a question? Feel free to reach out through the channels below:</p>
+            <p>Email: <a href="mailto:[your.email@example.com]">[your.email@example.com]</a></p>
+            <p>LinkedIn: <a href="[Your LinkedIn Profile URL]" target="_blank">[Your LinkedIn Name/Username]</a></p>
+            </section>
+    </main>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeModal()" aria-label="Close image modal">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Modal Image">
+        <div id="caption"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> [Your Name]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Hamburger Menu
+        const hamburgerMenu = document.querySelector('.hamburger-menu');
+        const mainMenu = document.querySelector('.main-menu');
+        if (hamburgerMenu && mainMenu) {
+            hamburgerMenu.addEventListener('click', () => {
+                hamburgerMenu.classList.toggle('active');
+                mainMenu.classList.toggle('active');
+                const isExpanded = mainMenu.classList.contains('active');
+                hamburgerMenu.setAttribute('aria-expanded', isExpanded.toString());
+                document.body.classList.toggle('no-scroll', isExpanded);
+            });
+        }
+
+        // Smooth Scroll & Close Mobile Menu
+        document.querySelectorAll('.main-menu a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    if (mainMenu && mainMenu.classList.contains('active')) {
+                        if(hamburgerMenu) hamburgerMenu.classList.remove('active');
+                        mainMenu.classList.remove('active');
+                        if(hamburgerMenu) hamburgerMenu.setAttribute('aria-expanded', 'false');
+                        document.body.classList.remove('no-scroll');
+                    }
+                    // Consider header height if nav is sticky and fixed for accurate scroll
+                    const headerOffset = document.querySelector('.site-nav')?.offsetHeight || 0;
+                    const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+                    const offsetPosition = elementPosition - headerOffset - 15; // 15px extra padding
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth"
+                    });
+                }
+            });
+        });
+        
+        // Image Modal
+        var modal = document.getElementById("imageModal");
+        var modalImg = document.getElementById("modalImage");
+        var captionText = document.getElementById("caption");
+        var activeImageOpener = null;
+
+        function openModal(src, altText) {
+            if (event && event.target) activeImageOpener = event.currentTarget || event.target;
+            if(modal && modalImg && captionText) {
+                modal.style.display = "flex"; 
+                modalImg.src = src;
+                modalImg.alt = altText || (activeImageOpener && activeImageOpener.alt ? activeImageOpener.alt : "Displayed Image");
+                captionText.innerHTML = altText || (activeImageOpener && activeImageOpener.alt ? activeImageOpener.alt : "Image");
+                document.body.classList.add('no-scroll');
+                setTimeout(() => modal.classList.add('visible'), 10);
+            }
+        }
+
+        function closeModal() {
+            if(modal) {
+                modal.classList.remove('visible');
+                setTimeout(() => {
+                    modal.style.display = "none";
+                    document.body.classList.remove('no-scroll');
+                    if (activeImageOpener) { try { activeImageOpener.focus(); } catch(e) {} activeImageOpener = null; }
+                }, 250); // Match CSS transition duration for opacity (0.25s)
+            }
+        }
+
+        if (modal) {
+            modal.addEventListener('click', function(event) { if (event.target == modal) closeModal(); });
+            document.addEventListener('keydown', function(event) { if (event.key === "Escape" && modal.classList.contains('visible')) closeModal(); });
+        }
+
+        // Scroll Animations for Sections
+        const sectionsToAnimate = document.querySelectorAll('.section-padding');
+        const animateInObserverOptions = { root: null, rootMargin: '0px 0px -15% 0px', threshold: 0.1 }; // Trigger a bit earlier
+
+        function handleSectionIntersection(entries, observer) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                } else {
+                    // entry.target.classList.remove('is-visible'); // Uncomment to re-animate on scroll up
+                }
+            });
+        }
+        
+        const animateInObserver = new IntersectionObserver(handleSectionIntersection, animateInObserverOptions);
+        sectionsToAnimate.forEach(section => {
+            animateInObserver.observe(section);
+        });
+
+        // Content Sliders
+        const contentSliders = document.querySelectorAll('.content-slider-container');
+        contentSliders.forEach(sliderContainer => {
+            const sliderWrapper = sliderContainer.querySelector('.content-slider-wrapper');
+            const prevButton = sliderContainer.querySelector('.slider-nav-button.prev');
+            const nextButton = sliderContainer.querySelector('.slider-nav-button.next');
+            const items = Array.from(sliderWrapper.querySelectorAll('.slider-item'));
+
+            if (!sliderWrapper || !prevButton || !nextButton || items.length === 0) return;
+
+            let currentIndex = 0;
+            let itemWidthWithMargin = 0;
+            let visibleItemsCount = 1; 
+
+            function calculateSliderDimensions() {
+                if (items.length > 0) {
+                    const firstItem = items[0];
+                    const itemStyle = getComputedStyle(firstItem);
+                    itemWidthWithMargin = firstItem.offsetWidth + parseInt(itemStyle.marginRight || '0') + parseInt(itemStyle.marginLeft || '0');
+                    
+                    if (sliderContainer.offsetWidth > 0 && itemWidthWithMargin > 0) {
+                        visibleItemsCount = Math.floor(sliderContainer.offsetWidth / itemWidthWithMargin); // How many full items fit
+                        visibleItemsCount = Math.max(1, visibleItemsCount); 
+                    } else {
+                        visibleItemsCount = items.length; 
+                    }
+                }
+                updateSliderControlsState();
+                sliderWrapper.style.transform = `translateX(-${currentIndex * itemWidthWithMargin}px)`;
+            }
+
+            function updateSliderControlsState() {
+                if (!prevButton || !nextButton) return;
+                prevButton.disabled = currentIndex === 0;
+                nextButton.disabled = currentIndex >= items.length - visibleItemsCount || items.length <= visibleItemsCount;
+            }
+
+            prevButton.addEventListener('click', () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    sliderWrapper.style.transform = `translateX(-${currentIndex * itemWidthWithMargin}px)`;
+                    updateSliderControlsState();
+                }
+            });
+
+            nextButton.addEventListener('click', () => {
+                let maxIndex = items.length - visibleItemsCount;
+                if (items.length <= visibleItemsCount) maxIndex = 0;
+
+                if (currentIndex < maxIndex) {
+                     currentIndex++;
+                }
+                currentIndex = Math.min(currentIndex, Math.max(0, maxIndex) );
+                sliderWrapper.style.transform = `translateX(-${currentIndex * itemWidthWithMargin}px)`;
+                updateSliderControlsState();
+            });
+            
+            calculateSliderDimensions(); 
+            window.addEventListener('resize', calculateSliderDimensions);
+            
+            setTimeout(calculateSliderDimensions, 150); 
+            if (typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(calculateSliderDimensions).observe(sliderContainer);
+                items.forEach(item => new ResizeObserver(calculateSliderDimensions).observe(item));
+            } else { 
+                window.addEventListener('load', calculateSliderDimensions);
+            }
+        });
+
+        // Typing Animation Script (for single intro element)
+        function startIntroTypingAnimation(containerSelector, textArray, typeSpeed = 110, deleteSpeed = 60, delayBetweenTexts = 2200) {
+            const animationContainer = document.querySelector(containerSelector);
+            if (!animationContainer) { return; }
+            const textOutputElement = animationContainer.querySelector('.typing-text-output');
+            if (!textOutputElement) { return; }
+
+            let textArrayIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            let timeoutId;
+
+            function type() {
+                clearTimeout(timeoutId);
+                const currentText = textArray[textArrayIndex];
+                let textToShow = '';
+                if (isDeleting) {
+                    textToShow = currentText.substring(0, charIndex -1);
+                    charIndex--;
+                    if (charIndex < 0) { 
+                        isDeleting = false; charIndex = 0; 
+                        textArrayIndex = (textArrayIndex + 1) % textArray.length;
+                        timeoutId = setTimeout(type, delayBetweenTexts / 2.5); // Short pause before new text
+                        return; 
+                    }
+                } else {
+                    textToShow = currentText.substring(0, charIndex + 1);
+                    charIndex++;
+                    if (charIndex > currentText.length) { 
+                        isDeleting = true;
+                        timeoutId = setTimeout(type, delayBetweenTexts); // Pause after typing
+                        return; 
+                    }
+                }
+                textOutputElement.textContent = textToShow;
+                timeoutId = setTimeout(type, isDeleting ? deleteSpeed : typeSpeed);
+            }
+            if (textArray && textArray.length > 0) type();
+        }
+        
+        // Experimental: Sequential Typing Animation for ALL major text elements
+        // Kept commented out by default due to performance/UX concerns.
+        // To enable, uncomment the call to initSequentialTypingForAllElements below.
+        /*
+        async function initSequentialTypingForAllElements(
+            mainContainerSelector = 'main',
+            elementSelectors = 'h2:not(.section-title), h3:not(.typing-text-output), p, li',
+            typeSpeed = 25 
+        ) {
+            // ... (JavaScript function from previous response) ...
+            // console.warn("EXPERIMENTAL: Sequential typing for all text is active.");
+            // ...
+        }
+        */
+
+        // DOMContentLoaded: Call Animations
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Intro Typing Animation (enabled by default)
+            // TODO: แก้ไขข้อความใน Array นี้ให้เป็นของคุณ และชื่อของคุณในข้อความแรก
+            const introTexts = [
+                "Hello! I'm [Your Name]", 
+                "A Web Developer",
+                "Welcome to My Portfolio"
+            ];
+            startIntroTypingAnimation(".typing-animation-container", introTexts);
+
+            // 2. EXPERIMENTAL: Sequential Typing for All Elements (disabled by default)
+            // --- To enable, remove the comment (/* ... */) around the next line. ---
+            // --- WARNING: This can significantly slow down your page and affect UX. Test thoroughly. ---
+            /*
+            initSequentialTypingForAllElements(
+                'main', 
+                'h2:not(.section-title), h3:not(.typing-text-output), p:not([class]), li', // Example selectors
+                20 // Example speed
+            );
+            */
+        });
+    </script>
+</body>
+</html>

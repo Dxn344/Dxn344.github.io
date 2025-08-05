@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Certificates - My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-monochrome all-items-page">
+
+    <nav> <div class="container nav-container">
+            <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+            </button>
+            <ul class="main-menu">
+                <li><a href="index.html#work">Work</a></li>
+                <li><a href="index.html#certificates">Certificates</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#learnings">Learnings</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="all-items-page-header">
+        <h1>All My Certificates</h1>
+        <p class="subtitle">A collection of my certifications and qualifications.</p>
+        <a href="index.html" class="main-action-btn back-to-main-portfolio-top"><i class="icon">🏠</i> Back to Main Portfolio</a>
+    </header>
+
+    <main>
+        <section class="container section-padding" style="padding-top: 30px; background-color: transparent; box-shadow: none;">
+            <div class="certificates-grid all-certificates-display">
+                <div class="certificate-item interactive-frame">
+                    <a href="javascript:void(0);" onclick="openImageModal('images/certificate1.jpg', '[ชื่อเกียรติบัตรที่ 1] - [ผู้ออก]')">
+                        <img src="images/certificate1.jpg" alt="[ชื่อเกียรติบัตรที่ 1]">
+                        <p>[ชื่อเกียรติบัตรที่ 1]</p>
+                        <p class="cert-issuer-display">[ผู้ออก]</p>
+                    </a>
+                </div>
+                <div class="certificate-item interactive-frame">
+                     <a href="javascript:void(0);" onclick="openImageModal('images/certificate2.png', '[ชื่อเกียรติบัตรที่ 2] - [ผู้ออก]')">
+                        <img src="images/certificate2.png" alt="[ชื่อเกียรติบัตรที่ 2]">
+                        <p>[ชื่อเกียรติบัตรที่ 2]</p>
+                        <p class="cert-issuer-display">[ผู้ออก]</p>
+                    </a>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeImageModal()">&times;</span>
+        <img class="modal-content" id="modalImageContent">
+        <div id="caption"></div>
+    </div>
+
+    <footer><div class="container"><p>&copy; <span id="currentYearAllCerts"></span> [ชื่อของคุณ].</p></div></footer>
+
+    <script>
+        document.getElementById('currentYearAllCerts').textContent = new Date().getFullYear();
+        // Hamburger Menu JS
+        const hamburgerMenuAllCerts = document.querySelector('nav .hamburger-menu');
+        const mainMenuAllCerts = document.querySelector('nav .main-menu');
+        if (hamburgerMenuAllCerts && mainMenuAllCerts) {
+            hamburgerMenuAllCerts.addEventListener('click', () => {
+                hamburgerMenuAllCerts.classList.toggle('active');
+                mainMenuAllCerts.classList.toggle('active');
+                document.body.classList.toggle('no-scroll', mainMenuAllCerts.classList.contains('active'));
+            });
+        }
+        // Image Modal JS (เหมือนกับใน index.html แต่ต้องแน่ใจว่า element id ไม่ซ้ำถ้าโหลดพร้อมกัน)
+        const imageModalAllCerts = document.getElementById("imageModal"); // Ensure correct modal selection
+        const modalImageContentAllCerts = document.getElementById("modalImageContent");
+        const imageModalCaptionAllCerts = document.getElementById("caption");
+        let activeImageOpenerAllCerts = null;
+
+        function openImageModal(src, altText) { // Function might be redefined, ensure no conflict if scripts are merged
+            if (event && event.target) activeImageOpenerAllCerts = event.currentTarget || event.target;
+            if (imageModalAllCerts && modalImageContentAllCerts && imageModalCaptionAllCerts) {
+                imageModalAllCerts.style.display = "flex";
+                modalImageContentAllCerts.src = src;
+                imageModalCaptionAllCerts.innerHTML = altText;
+                document.body.classList.add('no-scroll');
+                setTimeout(() => imageModalAllCerts.classList.add('visible'), 10);
+            }
+        }
+        function closeImageModal() {
+            if (imageModalAllCerts) {
+                imageModalAllCerts.classList.remove('visible');
+                setTimeout(() => imageModalAllCerts.style.display = "none", 300);
+            }
+            document.body.classList.remove('no-scroll');
+             if (activeImageOpenerAllCerts) { try { activeImageOpenerAllCerts.focus(); } catch(e) {} activeImageOpenerAllCerts = null; }
+        }
+        if (imageModalAllCerts) {
+            imageModalAllCerts.addEventListener('click', function(event) { if (event.target === imageModalAllCerts) closeImageModal(); });
+            document.addEventListener('keydown', function(event) { if (event.key === "Escape" && imageModalAllCerts.style.display === "flex") closeImageModal(); });
+        }
+    </script>
+</body>
+</html>

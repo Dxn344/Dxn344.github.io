@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[ชื่อโปรเจกต์ของคุณ] - Portfolio [ชื่อของคุณ]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-detail-page">
+
+    <nav class="sticky-nav"> <div class="container nav-container">
+            <a href="index.html" class="back-to-home-btn nav-btn"><i class="icon">🏠</i> กลับหน้าหลัก</a>
+            <span class="project-detail-title-nav">[ชื่อโปรเจกต์ย่อใน Nav]</span>
+        </div>
+    </nav>
+
+    <main class="project-detail-main-content">
+        <div class="container">
+            <section class="project-hero-section section-padding-detail">
+                <div class="project-hero-layout">
+                    <div class="hero-image-column">
+                        <img src="images/project1-main.jpg" alt="ภาพหลักของโปรเจกต์ [ชื่อโปรเจกต์เต็ม]">
+                    </div>
+                    <div class="hero-details-column">
+                        <h1>[ชื่อโปรเจกต์เต็ม]</h1>
+                        <p class="project-subtitle">[คำโปรยสั้นๆ หรือเทคโนโลยีหลักที่ใช้ในโปรเจกต์นี้]</p>
+                        <h2><i class="icon">📝</i> รายละเอียดโปรเจกต์</h2>
+                        <p>[ย่อหน้า 1: อธิบายภาพรวมของโปรเจกต์, ปัญหาที่แก้ไข หรือเป้าหมายหลักของโปรเจกต์นี้อย่างละเอียด]</p>
+                        <p>[ย่อหน้า 2: อธิบายบทบาทและความรับผิดชอบของคุณในโปรเจกต์, สิ่งที่คุณได้ลงมือทำ, หรือความท้าทายที่สำคัญที่คุณได้เผชิญและแก้ไข]</p>
+                        <p>[ย่อหน้า 3: อธิบายเทคโนโลยี, เครื่องมือ, หรือ Frameworks ที่คุณเลือกใช้ในโปรเจกต์ พร้อมเหตุผลสั้นๆ และผลลัพธ์ที่สำคัญหรือสิ่งที่เรียนรู้จากโปรเจกต์นี้]</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-additional-gallery section-padding-detail">
+                <h2 class="section-title"><i class="icon">🖼️</i> ภาพประกอบเพิ่มเติม</h2>
+                <div class="image-slider-container">
+                    <div class="image-slider-wrapper">
+                        <div class="slider-image-item">
+                            <img src="images/project1-img1.jpg" alt="ภาพประกอบโปรเจกต์ 1 - [คำอธิบายสั้นๆ]" onclick="openModal(this.src, this.alt)">
+                        </div>
+                        <div class="slider-image-item">
+                            <img src="images/project1-img2.jpg" alt="ภาพประกอบโปรเจกต์ 2 - [คำอธิบายสั้นๆ]" onclick="openModal(this.src, this.alt)">
+                        </div>
+                        <div class="slider-image-item">
+                            <img src="images/project1-img3.jpg" alt="ภาพประกอบโปรเจกต์ 3 - [คำอธิบายสั้นๆ]" onclick="openModal(this.src, this.alt)">
+                        </div>
+                        <div class="slider-image-item">
+                            <img src="images/project1-img4.jpg" alt="ภาพประกอบโปรเจกต์ 4 - [คำอธิบายสั้นๆ]" onclick="openModal(this.src, this.alt)">
+                        </div>
+                        <div class="slider-image-item">
+                            <img src="images/project1-img5.jpg" alt="ภาพประกอบโปรเจกต์ 5 - [คำอธิบายสั้นๆ]" onclick="openModal(this.src, this.alt)">
+                        </div>
+                        </div>
+                    <button class="slider-nav-button prev" aria-label="Previous image">&#10094;</button>
+                    <button class="slider-nav-button next" aria-label="Next image">&#10095;</button>
+                </div>
+            </section>
+
+            <section class="project-certificates-detail section-padding-detail">
+                <h2 class="section-title"><i class="icon">🏆</i> เกียรติบัตรที่เกี่ยวข้อง (ถ้ามี)</h2>
+                <div class="certificates-grid">
+                    <div class="certificate-item">
+                        <a href="images/project1-cert1.jpg" target="_blank" aria-label="ดูเกียรติบัตร [ชื่อเกียรติบัตรที่เกี่ยวข้อง 1]">
+                            <img src="images/project1-cert1.jpg" alt="[ชื่อเกียรติบัตรที่เกี่ยวข้อง 1]">
+                            <p>[ชื่อเกียรติบัตรที่เกี่ยวข้อง 1]</p>
+                        </a>
+                    </div>
+                    </div>
+            </section>
+
+            <div class="back-button-container section-padding-detail" style="background-color: transparent; box-shadow: none; padding-top: 20px; animation: none; opacity: 1; transform: none;">
+                <a href="index.html" class="back-button main-action-btn">
+                    <i class="icon">⬅️</i> กลับไปหน้า Portfolio หลัก
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="caption"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="currentYearDetail"></span> [ชื่อของคุณ]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- JavaScript for Current Year ---
+        document.getElementById('currentYearDetail').textContent = new Date().getFullYear(); // Use different ID if needed or same if only one page loaded at a time
+
+        // --- Modal Image Viewer Script ---
+        var modal = document.getElementById("imageModal");
+        var modalImg = document.getElementById("modalImage");
+        var captionText = document.getElementById("caption");
+        var activeImageOpener = null;
+
+        function openModal(src, alt) {
+            if (event && event.target) activeImageOpener = event.target;
+            modal.style.display = "block";
+            modalImg.src = src;
+            captionText.innerHTML = alt;
+            document.body.classList.add('no-scroll');
+        }
+
+        function closeModal() {
+            modal.style.display = "none";
+            document.body.classList.remove('no-scroll');
+            if (activeImageOpener) {
+                try { activeImageOpener.focus(); } catch(e) {} // Try to focus, catch error if element is gone
+                activeImageOpener = null;
+            }
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) closeModal();
+        }
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape" && modal.style.display === "block") closeModal();
+        });
+
+        // --- Image Slider Script ---
+        const sliderContainers = document.querySelectorAll('.image-slider-container');
+        sliderContainers.forEach(container => {
+            const sliderWrapper = container.querySelector('.image-slider-wrapper');
+            const prevButton = container.querySelector('.slider-nav-button.prev');
+            const nextButton = container.querySelector('.slider-nav-button.next');
+            const images = Array.from(sliderWrapper.querySelectorAll('.slider-image-item'));
+
+            if (!sliderWrapper || !prevButton || !nextButton || images.length === 0) return;
+
+            let currentIndex = 0;
+            let imageWidthWithMargin = 0;
+            let visibleImagesCount = 1;
+
+            function calculateDimensions() {
+                if (images.length > 0) {
+                    const firstImage = images[0];
+                    const imageStyle = getComputedStyle(firstImage);
+                    imageWidthWithMargin = firstImage.offsetWidth + parseInt(imageStyle.marginRight);
+                    
+                    if (container.offsetWidth > 0 && imageWidthWithMargin > 0) {
+                         visibleImagesCount = Math.max(1, Math.floor(container.offsetWidth / imageWidthWithMargin));
+                    } else {
+                        visibleImagesCount = 1; // Fallback
+                    }
+                }
+                updateSliderControls();
+            }
+
+            function updateSliderPosition() {
+                sliderWrapper.style.transform = `translateX(-${currentIndex * imageWidthWithMargin}px)`;
+                updateSliderControls();
+            }
+
+            function updateSliderControls() {
+                prevButton.disabled = currentIndex === 0;
+                nextButton.disabled = currentIndex >= images.length - visibleImagesCount || images.length <= visibleImagesCount;
+            }
+
+            prevButton.addEventListener('click', () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    updateSliderPosition();
+                }
+            });
+
+            nextButton.addEventListener('click', () => {
+                if (currentIndex < images.length - visibleImagesCount) {
+                    currentIndex++;
+                    updateSliderPosition();
+                }
+            });
+            
+            // Initial setup & resize handling
+            calculateDimensions(); // Initial calculation
+            window.addEventListener('resize', calculateDimensions); // Recalculate on resize
+
+            // Fallback for very quick resizes or initial loads where offsetWidth might be 0
+            setTimeout(calculateDimensions, 100);
+            if (typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(calculateDimensions).observe(container);
+            }
+        });
+
+        // --- Advanced Scroll Animations for Sections on Detail Page ---
+        // Using the same logic as index.html, targeting .section-padding-detail
+        const sectionsDetailToAnimate = document.querySelectorAll('.section-padding-detail');
+
+        const previewDetailObserverOptions = {
+            root: null,
+            rootMargin: '0px 0px -15% 0px',
+            threshold: 0.01
+        };
+        const animateInDetailObserverOptions = {
+            root: null,
+            rootMargin: '0px 0px -35% 0px',
+            threshold: 0.1
+        };
+
+        function handleDetailSectionIntersection(entries, observer, isPreviewTrigger) {
+            entries.forEach(entry => {
+                if (isPreviewTrigger) {
+                    if (entry.isIntersecting) {
+                        if (!entry.target.classList.contains('is-visible')) {
+                            entry.target.classList.add('section-preview-state');
+                        }
+                    } else {
+                        if (!entry.target.classList.contains('is-visible')) {
+                            entry.target.classList.remove('section-preview-state');
+                        }
+                    }
+                } else {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('section-preview-state');
+                        entry.target.classList.add('is-visible');
+                        // observer.unobserve(entry.target); // Optional
+                    } else {
+                        // entry.target.classList.remove('is-visible'); // Optional for re-animation
+                    }
+                }
+            });
+        }
+
+        const previewDetailObserver = new IntersectionObserver(
+            (entries, obs) => handleDetailSectionIntersection(entries, obs, true),
+            previewDetailObserverOptions
+        );
+        const animateInDetailObserver = new IntersectionObserver(
+            (entries, obs) => handleDetailSectionIntersection(entries, obs, false),
+            animateInDetailObserverOptions
+        );
+
+        sectionsDetailToAnimate.forEach(section => {
+            // Skip animation for back button container if it has inline style to disable it
+            if (section.classList.contains('back-button-container') && section.style.animation === 'none') {
+                return;
+            }
+            previewDetailObserver.observe(section);
+            animateInDetailObserver.observe(section);
+        });
+
+    </script>
+</body>
+</html>
